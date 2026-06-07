@@ -1,0 +1,6 @@
+{
+  "project_slug": "my-incident-agent",
+  "agent_name": "Incident Agent",
+  "author": "Robert Baburin",
+  "python_version": "3.11"
+}

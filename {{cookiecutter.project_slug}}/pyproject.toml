@@ -1,0 +1,14 @@
+[project]
+name = "{{cookiecutter.project_slug}}"
+version = "0.1.0"
+requires-python = ">={{cookiecutter.python_version}}"
+dependencies = [
+    "anthropic",
+    "pydantic",
+    "pydantic-settings",
+    "python-dotenv",
+    "click",
+]
+
+[project.scripts]
+agent = "incident_agent.cli:main"
